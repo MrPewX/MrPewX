@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Seva+%F0%9F%91%8B;Full-Stack+Developer;Open+Source+Enthusiast;Building+clean+and+useful+things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Dikta+%F0%9F%91%8B;Full-Stack+Developer;Open+Source+Enthusiast;Building+clean+and+useful+things" alt="Typing SVG" />
 </p>
 
 <h1 align="center">SI DONTOL</h1>
@@ -91,8 +91,8 @@ A personal project to explore UI/UX, automation, or scalable product design.
 I’m open to collaboration, freelance opportunities, and software development projects.
 
 You can reach me at:
-- Email: sevaanggryp@gmail.com
-- GitHub: https://github.com/yourusername
+- Email: diktahrakabooming@gmail.com
+- GitHub: https://github.com/MrPewX
 
 ---
 
